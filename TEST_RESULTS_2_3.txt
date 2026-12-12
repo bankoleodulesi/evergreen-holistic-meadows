@@ -1,0 +1,201 @@
+./usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0e1e7f10>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484220>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484310>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484400>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4844f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4845e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4846d0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4847c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4848b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4849a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484a90>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484130>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485030>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485210>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484d60>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484e50>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485120>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485300>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4853f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.......127.0.0.1 - - [08/Dec/2026 16:35:44] "GET /api/admin/requests HTTP/1.1" 401 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "POST /api/billing/staff/list HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "GET /api/admin/requests HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "GET /api/admin/overview HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "POST /api/admin/status HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "POST /api/schedule/manage HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "POST /api/admissions/staff/list HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "POST /api/notifications/list HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:35:44] "POST /api/billing/staff/list HTTP/1.1" 401 -
+...../mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484b80>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0e1e7f10>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4853f0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0e1e7e20>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485300>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485120>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484e50>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484d60>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485210>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485030>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484f40>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484130>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4849a0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4848b0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4847c0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4846d0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4845e0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4844f0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0e1e63e0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484400>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484310>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0e613d30>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484220>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d484040>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485b70>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485d50>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d485e40>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4862f0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486200>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4864d0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4865c0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4866b0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d4867a0>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486980>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486890>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486a70>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486d40>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486c50>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486e30>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486f20>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486110>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d486020>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht23/website/staff_identity.py:9: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fdc0d487880>
+  c.execute('INSERT INTO staff_audit VALUES(?,?,?,?)',(secrets.token_hex(16),email,event,int(time.time())))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.
+----------------------------------------------------------------------
+Ran 14 tests in 2.577s
+
+OK

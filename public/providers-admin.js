@@ -1,0 +1,5 @@
+'use strict';
+const $=id=>document.getElementById(id);let rows=[];
+async function load(){const r=await fetch('/api/admin/providers');if(!r.ok)throw Error('Administrator sign-in required. Return to the staff portal.');rows=await r.json();$('pick').replaceChildren(new Option('Add new provider',''));for(const p of rows)$('pick').add(new Option(p.name+' — '+p.status,p.id));$('editor').hidden=false;}
+$('pick').onchange=()=>{const p=rows.find(r=>r.id===$('pick').value);$('name').value=p?.name||'';$('state').value=p?.status||'unverified';$('attest').checked=false;};
+$('editor').onsubmit=async e=>{e.preventDefault();try{const r=await fetch('/api/admin/providers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:$('pick').value||null,name:$('name').value,status:$('state').value,attest:$('attest').checked})});const d=await r.json();if(!r.ok)throw Error(d.error);await load();$('pick').value=d.id;$('pick').onchange();$('message').textContent='Saved.';}catch(e){$('message').textContent=e.message;}};load().catch(e=>$('message').textContent=e.message);

@@ -1,0 +1,75 @@
+test_workflow (test_admissions.Admissions.test_workflow) ... ok
+test_billing (test_billing.Billing.test_billing) ... /usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db774ff10>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db6a34310>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_workflow (test_claims.ClaimsTests.test_workflow) ... ok
+test_connection_closes_and_rolls_back (test_consolidation.Consolidation.test_connection_closes_and_rolls_back) ... ok
+test_invalid_json_and_cache (test_consolidation.Consolidation.test_invalid_json_and_cache) ... ok
+test_aggregate (test_enterprise.Enterprise.test_aggregate) ... ok
+test_reversal (test_executive.ExecutiveTests.test_reversal) ... ok
+test_assets (test_gallery.Gallery.test_assets) ... ok
+test_markup (test_gallery.Gallery.test_markup) ... ok
+test_permissions (test_ht_coverage.CoverageTests.test_permissions) ... ok
+test_preference_review_isolation (test_ht_coverage.CoverageTests.test_preference_review_isolation) ... ok
+test_enrollment_replay (test_mfa.MFA.test_enrollment_replay) ... <frozen abc>:123: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db6a34400>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen abc>:123: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db774ff10>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen abc>:123: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db6a34130>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_copy_and_reject_nonempty (test_migration.MigrationTest.test_copy_and_reject_nonempty) ... ok
+test_outbox (test_notifications.Notifications.test_outbox) ... ok
+test_logout_and_expiry (test_overview_access.OverviewAccess.test_logout_and_expiry) ... ok
+test_partial_and_filter (test_partial_reversal.PartialTests.test_partial_and_filter) ... /usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db774e3e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db6a344f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db6a34130>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_close_reopen (test_periods.PeriodTests.test_close_reopen) ... ok
+test_bridge (test_portal.Portal.test_bridge) ... ok
+test_ranges_and_authorization (test_pricing.PricingTests.test_ranges_and_authorization) ... ok
+test_outcomes_and_reversals (test_provider_performance.ProviderTests.test_outcomes_and_reversals) ... ok
+test_http_denials (test_rbac.RBAC.test_http_denials) ... /usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db774e3e0>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db774ff10>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_matrix (test_rbac.RBAC.test_matrix) ... ok
+test_reassignment (test_rbac.RBAC.test_reassignment) ... ok
+test_allocations (test_reconciliation.ReconciliationTests.test_allocations) ... ok
+test_snapshot (test_revenue.RevenueTests.test_snapshot) ... ok
+test_capture (test_risk.RiskTests.test_capture) ... ok
+test_hardened_configuration (test_security.Security.test_hardened_configuration) ... ok
+test_http_headers (test_security.Security.test_http_headers) ... /usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db774e3e0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db774ff10>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db6a35300>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6db6a34e50>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_workflow (test_site.Site.test_workflow) ... ok
+test_exchange_replay_and_revocation (test_sso.Federation.test_exchange_replay_and_revocation) ... ok
+test_lifecycle (test_staff_identity.Staff.test_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 5.188s
+
+OK

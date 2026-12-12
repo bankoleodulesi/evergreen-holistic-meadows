@@ -1,0 +1,9 @@
+test_permissions (test_insurance_documents.Documents.test_permissions) ... ok
+test_workflow (test_insurance_documents.Documents.test_workflow) ... ok
+test_lifecycle (test_provider_directory.Directory.test_lifecycle) ... ok
+test_permissions (test_provider_directory.Directory.test_permissions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK

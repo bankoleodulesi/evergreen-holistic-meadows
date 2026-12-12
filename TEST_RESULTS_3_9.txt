@@ -1,0 +1,374 @@
+./usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837bf10>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654400>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776544f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776545e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776546d0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776547c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776548b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776549a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654a90>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654b80>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654c70>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654310>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655210>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.../mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654d60>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654310>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654e50>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655210>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655120>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654c70>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654b80>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654a90>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776549a0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837bf10>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776548b0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776547c0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776546d0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776545e0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776544f0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654400>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654130>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654220>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776558a0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655a80>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655b70>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655d50>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655e40>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655f30>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656020>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656110>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656200>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776562f0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776563e0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776564d0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776565c0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776566b0>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656980>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/revenue.py:21: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656a70>
+  invoices-=c.execute("SELECT COALESCE(SUM(a.amount-COALESCE((SELECT SUM(pr.amount) FROM ht_partial_reversals pr WHERE pr.allocation=a.id),0)),0) FROM ht_allocations a JOIN ht_invoices i ON i.id=a.invoice WHERE i.status='open' AND a.id NOT IN (SELECT allocation FROM ht_reversals)").fetchone()[0]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........./usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837a3e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656980>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776566b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776565c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837b790>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776564d0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776563e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656200>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656110>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656020>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655f30>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655e40>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655d50>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655b70>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655a80>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654220>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654130>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837b790>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776547c0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776548b0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654a90>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776546d0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837bf10>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654400>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654130>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654220>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......./usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776545e0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837bf10>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776544f0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654220>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654130>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655b70>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654400>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776546d0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654a90>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776548b0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776547c0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655e40>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655f30>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656020>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655d50>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656110>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837b790>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656200>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776563e0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776564d0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776565c0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776566b0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655210>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656890>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654310>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654d60>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654b80>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656b60>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656c50>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77657010>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654e50>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77655120>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656e30>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656d40>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77654c70>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656980>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776558a0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77657100>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656f20>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776571f0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776572e0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2594: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776573d0>
+  return tuple.__new__(cls, (args, kwargs))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...../mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837b790>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba7837bf10>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776573d0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776572e0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776571f0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776575b0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba776576a0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht39/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba77656f20>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...
+----------------------------------------------------------------------
+Ran 29 tests in 4.818s
+
+OK

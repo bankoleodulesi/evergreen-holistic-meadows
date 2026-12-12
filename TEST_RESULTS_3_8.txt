@@ -1,0 +1,383 @@
+./usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4bf10>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24400>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae244f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae245e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae246d0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae247c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae248b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae249a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24a90>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24b80>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24c70>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24310>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25210>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..../usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24d60>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24310>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24e50>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25210>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25120>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24c70>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24b80>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24a90>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae249a0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4bf10>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae248b0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae247c0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae246d0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae245e0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae244f0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24400>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24130>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24220>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae258a0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25a80>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25b70>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25d50>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25e40>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25f30>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26020>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26110>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26200>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae262f0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae263e0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae264d0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae265c0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae266b0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26980>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26a70>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/re/_compiler.py:110: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae267a0>
+  emit(SUCCESS)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......../usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4a3e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26890>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae267a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26a70>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26980>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4b790>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae266b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae265c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae263e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae262f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26200>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26110>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26020>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25f30>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25e40>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25d50>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25a80>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae258a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24220>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24130>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4b790>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae246d0>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae248b0>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae244f0>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24400>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4a3e0>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae258a0>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25a80>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/ht38/website/reconciliation.py:40: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25d50>
+  r=c.execute('SELECT status,actor FROM ht_closed_periods WHERE period=?',(period,)).fetchone()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......./usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24130>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4a3e0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24220>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25a80>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae258a0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25d50>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24400>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae244f0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae248b0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae246d0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26110>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae262f0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae263e0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae265c0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26200>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae266b0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4b790>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26980>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26a70>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae267a0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26890>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25b70>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25210>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae25120>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24b80>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24c70>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24310>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26c50>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26d40>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26f20>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae271f0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24e50>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae27010>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae27100>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae24d60>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae247c0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae245e0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26e30>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae26b60>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae272e0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae273d0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:1221: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae274c0>
+  def _execute_mock_call(self, /, *args, **kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..../usr/lib/python3.13/email/message.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4b790>
+  def __init__(self, policy=compat32):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/message.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8bb4a3e0>
+  def __init__(self, policy=compat32):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/message.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae27970>
+  def __init__(self, policy=compat32):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/message.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae274c0>
+  def __init__(self, policy=compat32):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/message.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae273d0>
+  def __init__(self, policy=compat32):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/message.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae276a0>
+  def __init__(self, policy=compat32):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/message.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fcb8ae27790>
+  def __init__(self, policy=compat32):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...
+----------------------------------------------------------------------
+Ran 28 tests in 4.865s
+
+OK

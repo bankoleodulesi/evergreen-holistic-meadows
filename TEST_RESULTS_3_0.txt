@@ -1,0 +1,257 @@
+./usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c6333e20>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4310>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4400>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d44f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d45e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d46d0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d47c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d48b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d49a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4a90>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4b80>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4220>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5120>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5300>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4e50>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4f40>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........./usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4c70>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4f40>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4e50>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5300>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5120>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5030>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c6333e20>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4220>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4b80>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4a90>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d49a0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d48b0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d47c0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d46d0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d45e0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4310>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4130>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4040>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5990>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4400>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5b70>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5c60>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c63323e0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c6757d30>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5e40>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5f30>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6020>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6110>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6200>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d62f0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d66b0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d67a0>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6890>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6980>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/feedparser.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6c50>
+  self._cur.set_raw(*self.policy.header_source_parse(lastvalue))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......./usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c63323e0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d64d0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d65c0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d63e0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c6757d30>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6e30>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d7010>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6c50>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6980>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d67a0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d66b0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d62f0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6890>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6200>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6110>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d6020>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5f30>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5e40>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5c60>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4310>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d45e0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4040>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4130>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d46d0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d49a0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4a90>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4220>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5030>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d4b80>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5990>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d47c0>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5120>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f46c55d5b70>
+  def add_type(self, type, ext, strict=True):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....
+----------------------------------------------------------------------
+Ran 21 tests in 3.833s
+
+OK

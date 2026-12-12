@@ -1,0 +1,200 @@
+./usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779e63e20>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110220>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110310>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110400>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791104f0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791105e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791106d0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791107c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791108b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791109a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110a90>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110130>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111030>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111210>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110d60>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110e50>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111120>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........./tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110b80>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779e63e20>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111120>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110e50>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110d60>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779e63f10>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111210>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111030>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110f40>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110130>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110a90>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791109a0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791108b0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791107c0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791105e0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791104f0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779e622f0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f177a28bd30>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110400>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110310>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110220>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779110040>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111c60>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111e40>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111f30>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779112020>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791122f0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111990>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791123e0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791126b0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779111b70>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779112890>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779112980>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779112a70>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779112b60>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791131f0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791132e0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779113010>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779113100>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791133d0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/server.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791136a0>
+  if not self.path.startswith("/api/"):self.send_header("Cache-Control","no-store")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....../tmp/ht27/website/sso.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779112f20>
+  if not c.execute('SELECT 1 FROM sso_links WHERE email=?',(who[0],)).fetchone() or not c.execute('SELECT 1 FROM sso_mfa_sessions WHERE session=?',(digest,)).fetchone():return None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/sso.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791134c0>
+  if not c.execute('SELECT 1 FROM sso_links WHERE email=?',(who[0],)).fetchone() or not c.execute('SELECT 1 FROM sso_mfa_sessions WHERE session=?',(digest,)).fetchone():return None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/sso.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779e622f0>
+  if not c.execute('SELECT 1 FROM sso_links WHERE email=?',(who[0],)).fetchone() or not c.execute('SELECT 1 FROM sso_mfa_sessions WHERE session=?',(digest,)).fetchone():return None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/sso.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779e63f10>
+  if not c.execute('SELECT 1 FROM sso_links WHERE email=?',(who[0],)).fetchone() or not c.execute('SELECT 1 FROM sso_mfa_sessions WHERE session=?',(digest,)).fetchone():return None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/sso.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f1779e63e20>
+  if not c.execute('SELECT 1 FROM sso_links WHERE email=?',(who[0],)).fetchone() or not c.execute('SELECT 1 FROM sso_mfa_sessions WHERE session=?',(digest,)).fetchone():return None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/sso.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f17791136a0>
+  if not c.execute('SELECT 1 FROM sso_links WHERE email=?',(who[0],)).fetchone() or not c.execute('SELECT 1 FROM sso_mfa_sessions WHERE session=?',(digest,)).fetchone():return None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht27/website/sso.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f177a28bd30>
+  if not c.execute('SELECT 1 FROM sso_links WHERE email=?',(who[0],)).fetchone() or not c.execute('SELECT 1 FROM sso_mfa_sessions WHERE session=?',(digest,)).fetchone():return None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..
+----------------------------------------------------------------------
+Ran 18 tests in 3.257s
+
+OK

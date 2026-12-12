@@ -1,0 +1,185 @@
+./usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4341a83d30>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c130>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c220>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c310>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c400>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c4f0>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c5e0>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c6d0>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c7c0>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c8b0>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c9a0>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c040>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3cf40>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3d120>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3cc70>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3cd60>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3d030>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/functools.py:55: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3d210>
+  pass
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.........../usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3ca90>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3d300>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4341a83f10>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4341a83d30>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4341a83e20>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3cb80>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3d210>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3d030>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3cd60>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3cc70>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3d120>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3cf40>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3ce50>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c9a0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c8b0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c7c0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c6d0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c5e0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c4f0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4341a822f0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c400>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c310>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4341eb3d30>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c220>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3c130>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3db70>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3dd50>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3de40>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e2f0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e200>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e4d0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e5c0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e6b0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e980>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e7a0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e3e0>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e890>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3ed40>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3ee30>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3ea70>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3ef20>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/mimetypes.py:240: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4340d3e110>
+  while line := fp.readline():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....
+----------------------------------------------------------------------
+Ran 16 tests in 3.168s
+
+OK

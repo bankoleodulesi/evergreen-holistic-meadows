@@ -1,0 +1,131 @@
+test_workflow (test_admissions.Admissions.test_workflow) ... /usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a263e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a264d0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a265c0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a266b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a267a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a26890>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_billing (test_billing.Billing.test_billing) ... ok
+test_aggregate (test_enterprise.Enterprise.test_aggregate) ... ok
+test_assets (test_gallery.Gallery.test_assets) ... ok
+test_markup (test_gallery.Gallery.test_markup) ... ok
+test_outbox (test_notifications.Notifications.test_outbox) ... ok
+test_bridge (test_portal.Portal.test_bridge) ... ok
+test_workflow (test_site.Site.test_workflow) ... /tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a267a0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a266b0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a265c0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a264d0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a26890>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a263e0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a272e0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a275b0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a26110>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27010>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a274c0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a276a0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27790>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27880>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27970>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a26200>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27a60>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27b50>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27c40>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27d30>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27e20>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25a27f10>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25750040>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25750130>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25750310>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25750400>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d257504f0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d257505e0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d257506d0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d257507c0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d257509a0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d25750a90>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/ht20/website/test_site.py:16: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0d257508b0>
+  except OSError:time.sleep(.1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_lifecycle (test_staff_identity.Staff.test_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.453s
+
+OK

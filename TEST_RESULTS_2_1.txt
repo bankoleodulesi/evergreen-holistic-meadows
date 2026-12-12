@@ -1,0 +1,156 @@
+test_workflow (test_admissions.Admissions.test_workflow) ... /usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a6b0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a7a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a890>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a980>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774aa70>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774ab60>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_billing (test_billing.Billing.test_billing) ... ok
+test_aggregate (test_enterprise.Enterprise.test_aggregate) ... ok
+test_assets (test_gallery.Gallery.test_assets) ... ok
+test_markup (test_gallery.Gallery.test_markup) ... ok
+test_outbox (test_notifications.Notifications.test_outbox) ... ok
+test_bridge (test_portal.Portal.test_bridge) ... ok
+test_http_denials (test_rbac.RBAC.test_http_denials) ... /usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774aa70>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a980>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a890>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a7a0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774ab60>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a6b0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774b5b0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774b880>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a2f0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774b2e0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774b790>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774b970>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774ba60>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774bb50>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774bc40>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774a4d0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774bd30>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774be20>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442774bf10>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c040>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c130>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c220>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c310>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c400>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c5e0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c6d0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c7c0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c8b0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747c9a0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747ca90>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747cc70>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747cd60>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747cb80>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f44276971f0>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4427b77d30>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747ce50>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/urllib/request.py:414: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f442747cf40>
+  for meth in dir(handler):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [08/Dec/2026 16:26:04] "GET /api/admin/requests HTTP/1.1" 401 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "POST /api/billing/staff/list HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "GET /api/admin/requests HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "GET /api/admin/overview HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "POST /api/admin/status HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "POST /api/schedule/manage HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "POST /api/admissions/staff/list HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "POST /api/notifications/list HTTP/1.1" 403 -
+127.0.0.1 - - [08/Dec/2026 16:26:04] "POST /api/billing/staff/list HTTP/1.1" 401 -
+ok
+test_matrix (test_rbac.RBAC.test_matrix) ... ok
+test_reassignment (test_rbac.RBAC.test_reassignment) ... ok
+test_workflow (test_site.Site.test_workflow) ... ok
+test_lifecycle (test_staff_identity.Staff.test_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.297s
+
+OK
