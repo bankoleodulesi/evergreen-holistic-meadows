@@ -207,5 +207,5 @@ if __name__=='__main__':
   init()
   with database.connect(DB) as c:c.execute('DELETE FROM staff_sessions')
  if not NAMED and len(PASSWORD)<12:raise SystemExit('Set HT_ADMIN_PASSWORD to a unique password of at least 12 characters.')
- p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=int(os.getenv('PORT','8080')));a=p.parse_args();init();host=os.getenv('HOST','127.0.0.1');print(f'http://{host}:{a.port}',flush=True);ThreadingHTTPServer((host,a.port),Handler).serve_forever()
+ p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=int(os.getenv('PORT','8080')));a=p.parse_args();init();host=os.getenv('HOST','0.0.0.0');print(f'http://{host}:{a.port}',flush=True);ThreadingHTTPServer((host,a.port),Handler).serve_forever()
  
